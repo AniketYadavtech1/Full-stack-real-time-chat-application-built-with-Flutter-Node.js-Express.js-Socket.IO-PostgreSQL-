@@ -100,10 +100,10 @@ class SignupScreen extends StatelessWidget {
                                   image: con.proFileImage.value,
                                   title: "Upload Profile Image",
                                   subtitle: "Click to upload File",
-                                  onTap: () => con.chooseImage("adarImage"),
+                                  onTap: () => con.chooseImage("profileImage"),
                                   validation: (value) {
                                     if (con.adarDoc.value != null && con.adarDoc.value != null) {
-                                      return "Please add Adhar Image";
+                                      return "Please add profile Image";
                                     }
                                   },
                                 ),

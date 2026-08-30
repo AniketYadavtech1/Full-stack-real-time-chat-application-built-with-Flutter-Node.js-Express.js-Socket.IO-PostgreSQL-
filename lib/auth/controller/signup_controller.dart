@@ -80,7 +80,6 @@ class SignupController extends GetxController {
 
   Future<bool> singUp() async {
     loading.value = true;
-
     try {
       final resp = await authService.registerUser(
         username: nameController.text,
@@ -88,7 +87,6 @@ class SignupController extends GetxController {
         password: passwordController.text,
         avatarUrl: avatarUrlController.text,
       );
-
       if (resp != null && resp.success == true) {
         AppUtils.show(resp.message ?? "Registration successful");
         Get.back();
